@@ -1,0 +1,272 @@
+/* ---------- Filter / sort dropdown ---------- */
+.filter-dropdown {
+    appearance: none;
+    background: var(--surface-container-low);
+    border: 1px solid var(--outline-variant);
+    border-radius: var(--radius-full);
+    padding: 8px 32px 8px 14px;
+    font-family: var(--font-sans);
+    font-size: 13px;
+    color: var(--on-surface);
+    min-width: 160px;
+    cursor: pointer;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'><path fill='none' stroke='%23466270' stroke-width='1.5' d='M1 1.5l5 5 5-5'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    outline: none;
+    transition: border-color 150ms ease;
+}
+.filter-dropdown:focus {
+    border-color: var(--primary);
+}
+
+/* ---------- Layout row helpers ---------- */
+.form-row-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 28px;
+}
+@media (max-width: 600px) {
+    .form-row-2 {
+        grid-template-columns: 1fr;
+    }
+}
+.form-row-1 {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 28px;
+}
+
+/* ---------- Field controls (.field-*) — public submit form ---------- */
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.field-label {
+    font-family: var(--font-sans);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--on-surface-variant);
+}
+.field-label .muted {
+    text-transform: none;
+    letter-spacing: 0;
+    color: var(--outline);
+    font-weight: 400;
+}
+.field-input,
+.field-textarea,
+.field-select {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid
+        color-mix(in oklab, var(--outline-variant) 65%, transparent);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    color: var(--on-surface);
+    padding: 10px 0;
+    outline: none;
+    transition: border-color 200ms ease;
+    width: 100%;
+    border-radius: 0;
+}
+.field-input:focus,
+.field-textarea:focus,
+.field-select:focus {
+    border-bottom-color: var(--primary);
+}
+.field-input::placeholder,
+.field-textarea::placeholder {
+    color: var(--outline-variant);
+}
+.field-textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+.field-error {
+    border-bottom-color: var(--error) !important;
+}
+.field-error-msg {
+    font-family: var(--font-sans);
+    font-size: 12px;
+    color: var(--error);
+    margin-top: 4px;
+}
+.field-select {
+    appearance: none;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'><path fill='none' stroke='%23466270' stroke-width='1.5' d='M1 1.5l5 5 5-5'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 4px center;
+    padding-right: 24px;
+    cursor: pointer;
+}
+
+/* ---------- Upload drop zone ---------- */
+.upload-zone {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+    min-height: 180px;
+    width: 100%;
+    box-sizing: border-box;
+
+    border: 2px dashed color-mix(in oklab, var(--outline-variant) 60%, transparent);
+
+    border-radius: var(--radius-md);
+    padding: 36px 24px;
+    text-align: center;
+    cursor: pointer;
+
+    transition:
+        border-color 200ms ease,
+        background 200ms ease;
+}
+
+.upload-zone:hover {
+    border-color: var(--primary);
+    background: color-mix(in oklab, var(--secondary-fixed) 12%, transparent);
+}
+.upload-zone.has-file {
+    border-color: var(--primary);
+    background: color-mix(in oklab, var(--secondary-fixed) 18%, transparent);
+}
+.upload-zone input[type="file"] {
+    display: none;
+}
+.upload-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--surface-container-low);
+    margin: 0 auto 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+}
+.upload-icon .material-symbols-outlined {
+    font-size: 22px;
+}
+.upload-text {
+    font-family: var(--font-sans);
+    font-size: 14px;
+    color: var(--on-surface);
+    margin-bottom: 4px;
+}
+.upload-hint {
+    font-family: var(--font-sans);
+    font-size: 12px;
+    color: var(--outline);
+}
+
+/* ---------- Checkbox row ---------- */
+.checkbox-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    flex: 1;
+}
+.checkbox-row input[type="checkbox"] {
+    accent-color: var(--primary);
+    width: 16px;
+    height: 16px;
+    margin-top: 2px;
+}
+.checkbox-row label {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    color: var(--on-surface-variant);
+    line-height: 1.5;
+}
+.checkbox-row label a {
+    color: var(--primary);
+    text-decoration: underline;
+}
+
+/* ---------- Submit row ---------- */
+.submit-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    justify-content: space-between;
+    margin-top: 28px;
+    flex-wrap: wrap;
+}
+
+/* ---------- Form error summary ---------- */
+.form-summary-error {
+    background: color-mix(in oklab, var(--error) 8%, transparent);
+    border: 1px solid color-mix(in oklab, var(--error) 35%, transparent);
+    color: var(--error);
+    padding: 14px 18px;
+    border-radius: var(--radius-md);
+    margin-bottom: 24px;
+    font-family: var(--font-sans);
+    font-size: 13px;
+}
+.form-summary-error ul {
+    margin: 6px 0 0 18px;
+    padding: 0;
+}
+
+/* ---------- Field controls (.form-field-*) — admin login / filters ---------- */
+/* The admin area uses .form-field instead of .field. Same visual style. */
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 24px;
+}
+.form-field__label {
+    font-family: var(--font-sans);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--on-surface-variant);
+}
+.form-field__input,
+.form-field__select {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid
+        color-mix(in oklab, var(--outline-variant) 65%, transparent);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    color: var(--on-surface);
+    padding: 10px 0;
+    outline: none;
+    transition: border-color 200ms ease;
+    width: 100%;
+    border-radius: 0;
+}
+.form-field__input:focus,
+.form-field__select:focus {
+    border-bottom-color: var(--primary);
+}
+.form-field__input::placeholder {
+    color: var(--outline-variant);
+}
+.form-field__select {
+    appearance: none;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'><path fill='none' stroke='%23466270' stroke-width='1.5' d='M1 1.5l5 5 5-5'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 4px center;
+    padding-right: 24px;
+    cursor: pointer;
+}
+
+/* ---------- Muted helper text ---------- */
+.muted {
+    font-family: var(--font-sans);
+    font-size: 12px;
+    color: var(--outline);
+    font-style: italic;
+}

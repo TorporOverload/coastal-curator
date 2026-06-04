@@ -1,0 +1,10 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /uploads/
+Disallow: /config/
+Disallow: /includes/
+Disallow: /common/
+Disallow: /confirmation.php
+Allow: /
+
+Sitemap: http://localhost/coastal-curator/sitemap.php

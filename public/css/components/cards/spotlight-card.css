@@ -1,0 +1,39 @@
+/* ============================================================
+   Component — Spotlight / Quote Card
+   Curator quote card displayed in the submit sidebar.
+   ============================================================ */
+
+.submit-quote-card {
+    background: var(--surface-container);
+    border-radius: var(--radius-md);
+    padding: 28px 32px;
+    position: relative;
+}
+.submit-quote-icon {
+    font-family: var(--font-serif);
+    font-size: 56px;
+    color: var(--secondary);
+    line-height: 0.6;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    opacity: 0.5;
+}
+.submit-quote-body {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 19px;
+    color: var(--primary);
+    line-height: 1.55;
+    padding-left: 36px;
+    margin-bottom: 14px;
+}
+.submit-quote-attr {
+    font-family: var(--font-sans);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--on-surface-variant);
+    padding-left: 36px;
+}

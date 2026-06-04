@@ -1,0 +1,75 @@
+/* ---------- Buttons ---------- */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    padding: 14px 28px;
+    border-radius: var(--radius-full);
+    border: none;
+    cursor: pointer;
+    transition: all 180ms ease;
+    white-space: nowrap;
+}
+.btn:active {
+    transform: scale(0.97);
+}
+.btn .material-symbols-outlined {
+    font-size: 16px;
+}
+.btn-primary {
+    background: var(--primary);
+    color: var(--on-primary);
+}
+.btn-primary:hover {
+    opacity: 0.9;
+}
+.btn-outline {
+    background: transparent;
+    color: var(--primary);
+    border: 1px solid var(--outline-variant);
+}
+.btn-outline:hover {
+    background: var(--secondary-container);
+    border-color: var(--primary);
+}
+.btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: transparent;
+    color: var(--primary);
+    padding: 14px 6px;
+    border-radius: 0;
+    border: none;
+    cursor: pointer;
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    transition: opacity 180ms ease;
+}
+.btn-ghost:hover {
+    opacity: 0.6;
+}
+.btn-ghost::after {
+    content: "";
+    display: inline-block;
+    width: 14px;
+    height: 1px;
+    background: currentColor;
+    margin-left: 4px;
+    transition: width 200ms ease;
+}
+.btn-ghost:hover::after {
+    width: 24px;
+}
+.btn-ghost--icon::after {
+    display: none;
+}

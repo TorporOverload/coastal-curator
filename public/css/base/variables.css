@@ -1,0 +1,33 @@
+/* ---------- Design tokens ---------- */
+:root {
+    --primary: #004451;
+    --secondary: #466270;
+    --surface: #fafaf5;
+    --surface-container-low: #f4f4ef;
+    --surface-container: #eeeee9;
+    --surface-container-high: #e8e8e3;
+    --surface-container-highest: #e3e3de;
+    --on-surface: #1a1c19;
+    --on-surface-variant: #3f484b;
+    --outline: #6f797c;
+    --outline-variant: #bfc8cb;
+    --secondary-container: #c6e4f4;
+    --secondary-fixed: #c9e7f7;
+    --on-primary: #ffffff;
+    --error: #ba1a1a;
+    --approved-bg: #e4f5e8;
+    --approved-text: #1a5c2a;
+    --featured-bg: #fff8e7;
+    --featured-text: #7a5500;
+
+    --radius-sm: 2px;
+    --radius-md: 4px;
+    --radius-lg: 8px;
+    --radius-full: 9999px;
+
+    --ocean-shadow: 0 20px 40px rgba(0, 31, 38, 0.06);
+    --ocean-shadow-lg: 0 32px 64px rgba(0, 31, 38, 0.1);
+
+    --font-serif: "Noto Serif", Georgia, serif;
+    --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+}

@@ -1,0 +1,137 @@
+
+.confirm-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 32px;
+    background: radial-gradient(
+        circle at 50% 30%,
+        color-mix(in oklab, var(--secondary-fixed) 25%, transparent) 0,
+        var(--surface) 70%
+    );
+}
+.confirm-card {
+    max-width: 580px;
+    text-align: center;
+}
+.confirm-check {
+    width: 76px;
+    height: 76px;
+    border-radius: 50%;
+    background: var(--secondary-fixed);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 32px;
+    color: var(--primary);
+}
+.confirm-check .material-symbols-outlined {
+    font-size: 32px;
+}
+.confirm-h1 {
+    font-family: var(--font-serif);
+    font-size: 38px;
+    color: var(--primary);
+    margin-bottom: 16px;
+    font-weight: 400;
+}
+.confirm-body {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    color: var(--on-surface-variant);
+    line-height: 1.7;
+    margin-bottom: 32px;
+}
+.confirm-ref {
+    display: inline-block;
+    background: var(--surface-container-low);
+    border: 1px solid var(--outline-variant);
+    border-radius: var(--radius-md);
+    padding: 16px 28px;
+    margin-bottom: 48px;
+    text-align: left;
+}
+.confirm-ref-label {
+    font-family: var(--font-sans);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--secondary);
+    margin-bottom: 6px;
+}
+.confirm-ref-value {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    color: var(--primary);
+    letter-spacing: 0.1em;
+}
+
+/* ---------- Progress timeline ---------- */
+.confirm-timeline {
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    margin-bottom: 48px;
+}
+.confirm-step {
+    flex: 1;
+    text-align: center;
+    position: relative;
+    padding: 0 12px;
+}
+.confirm-step::after {
+    content: "";
+    position: absolute;
+    top: 14px;
+    left: 60%;
+    width: 80%;
+    height: 1px;
+    background: var(--outline-variant);
+}
+.confirm-step:last-child::after {
+    display: none;
+}
+.confirm-dot {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 1.5px solid var(--primary);
+    background: var(--surface);
+    margin: 0 auto 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 700;
+    position: relative;
+    z-index: 1;
+}
+.confirm-dot .material-symbols-outlined {
+    font-size: 16px;
+}
+.confirm-step.complete .confirm-dot {
+    background: var(--primary);
+    color: #fff;
+}
+.confirm-step-h {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--on-surface);
+    margin-bottom: 4px;
+}
+.confirm-step-d {
+    font-family: var(--font-sans);
+    font-size: 12px;
+    color: var(--on-surface-variant);
+    line-height: 1.5;
+}
+.confirm-actions {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+}

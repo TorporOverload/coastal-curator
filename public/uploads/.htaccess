@@ -1,0 +1,32 @@
+# Disable directory listings — otherwise the contents of uploads/ are
+# enumerable via a plain GET /uploads/ once index.php is denied below.
+Options -Indexes
+
+# Block PHP execution inside the user-upload directory. A successful
+# MIME/extension check on submit is not enough on its own — a polyglot
+# JPEG that's also valid PHP becomes RCE the moment Apache hands the
+# file to the PHP handler. This guarantees the request is served as a
+# static file no matter what's inside it.
+
+# Apache 2.4+: disable the PHP handler for this directory tree.
+<IfModule mod_php7.c>
+    php_flag engine off
+</IfModule>
+<IfModule mod_php8.c>
+    php_flag engine off
+</IfModule>
+
+# Belt-and-braces: strip any handler that would interpret these.
+RemoveHandler .php .phtml .php3 .php4 .php5 .phps .pht
+RemoveType    .php .phtml .php3 .php4 .php5 .phps .pht
+
+# Refuse the request entirely if someone tries to GET a script-like name.
+<FilesMatch "\.(php|phtml|php3|php4|php5|phps|pht|cgi|pl|py|jsp|asp|aspx|sh)$">
+    Require all denied
+</FilesMatch>
+
+# Force a safe Content-Type for served files (images render fine; anything
+# else downloads instead of executing in the browser).
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+</IfModule>

@@ -1,0 +1,137 @@
+/* Page — Submit Art */
+
+/* ---------- Two-column page layout ---------- */
+.submit-grid {
+    display: grid;
+    grid-template-columns: 5fr 7fr;
+    min-height: calc(100vh - 72px);
+}
+@media (max-width: 960px) {
+    .submit-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ---------- Left sidebar ---------- */
+.submit-sidebar {
+    background: var(--surface-container-low);
+    padding: 80px 56px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 32px;
+}
+.submit-sidebar h1 {
+    font-family: var(--font-serif);
+    font-size: clamp(36px, 4vw, 48px);
+    color: var(--primary);
+    font-weight: 400;
+    line-height: 1.1;
+}
+.submit-sidebar h1 em {
+    font-style: italic;
+}
+.submit-sidebar p {
+    font-family: var(--font-sans);
+    font-size: 17px;
+    color: var(--on-surface-variant);
+    line-height: 1.7;
+}
+
+/* ---------- Social proof strip ---------- */
+.submit-social {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.submit-avatars {
+    display: flex;
+}
+.submit-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid var(--surface-container-low);
+    margin-left: -10px;
+    background: var(--surface-container-high);
+}
+.submit-avatar:first-child {
+    margin-left: 0;
+}
+.submit-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.submit-social-text {
+    font-family: var(--font-sans);
+    font-size: 14px;
+    color: var(--on-surface-variant);
+}
+
+/* ---------- Right form column ---------- */
+.submit-form-wrap {
+    padding: 80px 56px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+.submit-form-card {
+    background: #ffffff;
+    border: 1px solid var(--outline-variant);
+    border-radius: var(--radius-lg);
+    padding: 40px;
+    width: 100%;
+    max-width: 580px;
+}
+.submit-form-card .eyebrow {
+    display: block;
+}
+.submit-form-card h2 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    font-size: 28px;
+    color: var(--primary);
+    margin: 8px 0 28px;
+}
+.submit-form-card h2 em {
+    font-style: italic;
+}
+
+/* ---------- Greyscale image strip beneath the form ---------- */
+.greyscale-strip {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 16px;
+    padding: 48px 32px 80px;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+.gs-thumb {
+    aspect-ratio: 1/1;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    background: var(--surface-container-high);
+}
+.gs-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition:
+        filter 700ms ease,
+        transform 700ms ease;
+}
+.gs-thumb:hover img {
+    filter: grayscale(0%);
+    transform: scale(1.05);
+}
+.greyscale-strip > .gs-thumb:nth-child(2n) {
+    transform: translateY(28px);
+}
+@media (max-width: 700px) {
+    .greyscale-strip {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

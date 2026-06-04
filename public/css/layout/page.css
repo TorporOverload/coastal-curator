@@ -1,0 +1,55 @@
+/* ---------- Section heading (shared across public pages) ---------- */
+.section-heading {
+    font-family: var(--font-serif);
+    font-size: clamp(28px, 3.4vw, 36px);
+    color: var(--primary);
+    font-weight: 400;
+    line-height: 1.15;
+    margin-bottom: 16px;
+}
+.section-heading em {
+    font-style: italic;
+}
+
+/* ---------- Empty featured placeholder ---------- */
+.empty-featured {
+    text-align: center;
+    padding: 80px 0;
+    color: var(--on-surface-variant);
+    font-style: italic;
+}
+
+/* ---------- Admin layout ---------- */
+.admin-main {
+    padding-top: 96px;
+    padding-bottom: 80px;
+    min-height: 100vh;
+    background: var(--surface);
+    font-family: var(--font-sans);
+}
+.container--admin {
+    max-width: 1440px;
+    padding: 0 32px;
+}
+.container--narrow {
+    max-width: 880px;
+    padding: 0 32px;
+    margin: 0 auto;
+}
+
+/* ---------- Admin page header ---------- */
+.admin-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 32px;
+    margin-bottom: 32px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid var(--outline-variant);
+}
+.admin-header__title {
+    font-family: var(--font-serif);
+    font-size: 30px;
+    color: var(--primary);
+    font-weight: 400;
+}

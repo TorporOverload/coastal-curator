@@ -1,0 +1,15 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /coastal-curator/
+
+    # Send the site root to the front controller
+    RewriteRule ^$ public/index.php [L,QSA]
+
+    # Serve real files/directories directly
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    # Everything else goes through public/index.php
+    RewriteRule ^ public/index.php [L,QSA]
+</IfModule>

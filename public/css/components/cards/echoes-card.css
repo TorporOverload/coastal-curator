@@ -1,0 +1,73 @@
+/* ============================================================
+   Component — Echoes Card
+   "You may also like" / echoes grid on the public artwork detail page.
+   ============================================================ */
+
+.echoes-grid {
+    display: grid;
+    grid-template-columns: 8fr 4fr;
+    gap: 32px;
+    padding: 32px 0 80px;
+}
+@media (max-width: 960px) {
+    .echoes-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.echoes-card {
+    cursor: pointer;
+    display: block;
+    text-decoration: none;
+}
+.echoes-large {
+    aspect-ratio: 16/10;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    background: var(--surface-container-high);
+}
+.echoes-small {
+    aspect-ratio: 4/5;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    background: var(--surface-container-high);
+}
+.echoes-large.orient-p {
+    aspect-ratio: 4/5;
+}
+.echoes-large.orient-s {
+    aspect-ratio: 1/1;
+}
+.echoes-small.orient-l {
+    aspect-ratio: 3/2;
+}
+.echoes-small.orient-s {
+    aspect-ratio: 1/1;
+}
+.echoes-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 800ms ease;
+}
+.echoes-card:hover img {
+    transform: scale(1.03);
+}
+.echoes-meta {
+    padding: 18px 4px;
+}
+.echoes-title {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 24px;
+    color: var(--primary);
+    margin-bottom: 4px;
+}
+.echoes-sub {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--secondary);
+    font-weight: 700;
+}

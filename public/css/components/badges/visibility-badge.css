@@ -1,0 +1,27 @@
+/* ============================================================
+   Component — Visibility Badge
+   Public / hidden visibility indicator on admin artwork detail.
+   ============================================================ */
+
+.visibility-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 12px;
+    border-radius: var(--radius-full);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+.visibility-badge--visible {
+    background: var(--featured-bg);
+    color: var(--featured-text);
+}
+.visibility-badge--hidden {
+    background: var(--surface-container-high);
+    color: var(--outline);
+}
+.visibility-badge .material-symbols-outlined {
+    font-size: 14px;
+}

@@ -1,0 +1,13 @@
+/* ---------- Layout ---------- */
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 32px;
+}
+.page {
+    padding-top: 72px;
+    min-height: 100vh;
+}
+.page-fade {
+    animation: pageFade 460ms cubic-bezier(0.16, 1, 0.3, 1);
+}

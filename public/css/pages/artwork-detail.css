@@ -1,0 +1,192 @@
+/* ---------- Back link ---------- */
+.detail-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--on-surface-variant);
+    padding: 32px 0 24px;
+    text-decoration: none;
+    transition: color 200ms ease;
+}
+.detail-back:hover {
+    color: var(--primary);
+}
+.detail-back .material-symbols-outlined {
+    font-size: 16px;
+}
+
+/* ---------- Two-column detail grid ---------- */
+.detail-grid {
+    display: grid;
+    grid-template-columns: 60% 40%;
+    gap: 64px;
+    align-items: start;
+    padding-bottom: 96px;
+}
+@media (max-width: 960px) {
+    .detail-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+}
+
+/* ---------- Artwork image ---------- */
+.detail-image {
+    aspect-ratio: 4/5;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: var(--ocean-shadow);
+    background: var(--surface-container-high);
+}
+.detail-image.orient-l {
+    aspect-ratio: 3/2;
+}
+.detail-image.orient-s {
+    aspect-ratio: 1/1;
+}
+.detail-image.orient-p {
+    aspect-ratio: 4/5;
+}
+.detail-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: filter 400ms ease;
+}
+.detail-image:hover img {
+    filter: brightness(1.04) contrast(1.02);
+}
+
+/* ---------- Curator card (below image) ---------- */
+.detail-curator-card {
+    background: var(--surface-container-low);
+    border-radius: var(--radius-md);
+    padding: 32px;
+    margin: 32px 0 0 48px;
+    max-width: 380px;
+}
+@media (max-width: 960px) {
+    .detail-curator-card {
+        margin-left: 0;
+    }
+}
+.detail-curator-label {
+    font-family: var(--font-sans);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--primary);
+    margin-bottom: 14px;
+}
+.detail-curator-quote {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 19px;
+    line-height: 1.65;
+    color: var(--on-surface-variant);
+}
+
+/* ---------- Right column (sticky info panel) ---------- */
+.detail-right {
+    position: sticky;
+    top: 110px;
+}
+@media (max-width: 960px) {
+    .detail-right {
+        position: static;
+    }
+}
+.detail-eyebrow {
+    font-family: var(--font-sans);
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--secondary);
+    margin-bottom: 18px;
+}
+.detail-title {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: clamp(40px, 5vw, 56px);
+    color: var(--primary);
+    font-weight: 400;
+    line-height: 1.05;
+    margin-bottom: 32px;
+}
+.detail-artist-block {
+    border-left: 1px solid var(--outline-variant);
+    padding: 6px 0 6px 24px;
+    margin-bottom: 36px;
+}
+.detail-artist-name {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    color: var(--on-surface);
+    margin-bottom: 4px;
+}
+.detail-artist-meta {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    color: var(--on-surface-variant);
+}
+.detail-section {
+    margin-bottom: 32px;
+}
+.detail-section-label {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--on-surface-variant);
+    margin-bottom: 14px;
+}
+.detail-section-body {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.75;
+    color: var(--on-surface-variant);
+}
+
+/* ---------- Technical specs grid ---------- */
+.detail-tech-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px 32px;
+    border-top: 1px solid
+        color-mix(in oklab, var(--outline-variant) 40%, transparent);
+    border-bottom: 1px solid
+        color-mix(in oklab, var(--outline-variant) 40%, transparent);
+    padding: 32px 0;
+    margin-bottom: 32px;
+}
+.detail-tech-label {
+    font-family: var(--font-sans);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--on-surface-variant);
+    margin-bottom: 6px;
+}
+.detail-tech-value {
+    font-family: var(--font-serif);
+    font-size: 18px;
+    color: var(--on-surface);
+}
+
+/* ---------- Action buttons ---------- */
+.detail-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.detail-actions .btn {
+    width: 100%;
+}

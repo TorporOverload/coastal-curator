@@ -1,0 +1,12 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # If the user is requesting a real file or directory, serve it directly
+    # (images, CSS, JS, uploads, etc.)
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+
+    # Otherwise, send ALL traffic to index.php
+    # QSA preserves query strings
+    RewriteRule ^(.*)$ index.php [QSA,L]
+</IfModule>

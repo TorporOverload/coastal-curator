@@ -1,0 +1,47 @@
+/* admin data tables*/
+
+.admin-table-wrapper {
+    background: #fff;
+    border: 1px solid var(--outline-variant);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    margin-bottom: 24px;
+}
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.admin-table thead th {
+    background: var(--surface-container-low);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--on-surface-variant);
+    text-align: left;
+    padding: 14px 20px;
+}
+.admin-table tbody td {
+    padding: 16px 20px;
+    font-size: 14px;
+    color: var(--on-surface-variant);
+    border-top: 1px solid
+        color-mix(in oklab, var(--outline-variant) 30%, transparent);
+    vertical-align: middle;
+}
+.admin-table tbody tr:hover {
+    background: color-mix(in oklab, var(--surface-container-low) 60%, transparent);
+}
+.admin-table__title {
+    font-family: var(--font-serif);
+    font-size: 16px;
+    color: var(--primary);
+}
+.admin-table__artist {
+    font-family: var(--font-sans);
+    color: var(--on-surface);
+}
+.admin-table__actions {
+    display: flex;
+    gap: 16px;
+}

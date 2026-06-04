@@ -1,0 +1,32 @@
+/* ============================================================
+   Component — Status Pill
+   Approval / workflow status badge used in admin tables.
+   ============================================================ */
+
+.status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 12px;
+    border-radius: var(--radius-full);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+.status-pill--pending {
+    background: var(--secondary-fixed);
+    color: var(--primary);
+}
+.status-pill--approved {
+    background: var(--approved-bg);
+    color: var(--approved-text);
+}
+.status-pill--archived {
+    background: var(--surface-container-high);
+    color: var(--outline);
+}
+.status-pill--rejected {
+    background: color-mix(in oklab, var(--error) 12%, transparent);
+    color: var(--error);
+}
